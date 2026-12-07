@@ -73,6 +73,7 @@ import org.spotube.spotube.modules.settings.sections.languageRegionSection
 import org.spotube.spotube.modules.settings.sections.playbackSection
 import org.spotube.spotube.modules.settings.sections.supportSection
 import org.spotube.spotube.modules.settings.sections.SettingsPageTitle
+import org.spotube.spotube.modules.settings.sections.aboutCreditSection
 import org.spotube.spotube.modules.settings.sections.updatesSection
 import org.spotube.spotube.modules.shell.LocalAppShellBottomInset
 import org.spotube.spotube.resources.iconsax.Iconsax
@@ -328,8 +329,10 @@ private fun SettingsTabContent(
                                     settingsViewModel = settingsViewModel,
                                     includeHeader = false)
 
-                            SettingsTab.About ->
+                            SettingsTab.About -> {
                                 updatesSection(settings, settingsViewModel, includeHeader = false)
+                                aboutCreditSection()
+                            }
                         }
                     }
                 }

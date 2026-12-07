@@ -49,7 +49,7 @@ data class UserSettings(
 
     // Appearance
     val theme: Theme = Theme.SYSTEM,
-    val palette: MillenniumPalette = MillenniumPalette.Blue,
+    val palette: MillenniumPalette = MillenniumPalette.Lime,
     /**
      * Selected theme: `builtin:millennium` (the plain Millennium look, whose accent is [palette]), `builtin:modern`, or the
      * id of an installed theme package. Null and the older `builtin:blue/orange/lime` values mean Millennium.

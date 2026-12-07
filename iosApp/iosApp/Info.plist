@@ -12,10 +12,10 @@
 	<array>
 		<dict>
 			<key>CFBundleURLName</key>
-			<string>org.spotube.spotube</string>
+			<string>br.com.pvsr.music</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
-				<string>spotube</string>
+				<string>pvsrmusic</string>
 			</array>
 		</dict>
 	</array>

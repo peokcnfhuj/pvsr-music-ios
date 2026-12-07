@@ -278,7 +278,7 @@ fun App(
                         onDismiss = appUpdateService::dismissUpdate,
                         onIgnore = appUpdateService::ignoreUpdate,
                         onUpdate = {
-                            runCatching { openUrlInBrowser("https://spotube.org/downloads/") }
+                            runCatching { openUrlInBrowser("https://github.com/peokcnfhuj/pvsr-music-ios/releases") }
                             appUpdateService.dismissUpdate()
                         })
                 }

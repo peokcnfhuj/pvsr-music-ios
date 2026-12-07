@@ -20,11 +20,15 @@ package org.spotube.spotube.modules.settings.sections
 import androidx.compose.foundation.lazy.LazyListScope
 import org.spotube.spotube.modules.settings.SettingsViewModel
 import org.spotube.spotube.modules.settings.UserSettings
+import org.spotube.spotube.modules.settings.components.SettingCardItem
 import org.spotube.spotube.modules.settings.components.SwitchSettingCard
+import org.spotube.spotube.openUrlInBrowser
 import org.spotube.spotube.resources.iconsax.Iconsax
 import org.spotube.spotube.resources.iconsax.IconsaxRefreshArrow2
 import org.jetbrains.compose.resources.stringResource
 import spotube.composeapp.generated.resources.Res
+import spotube.composeapp.generated.resources.settings_about_based_on_subtitle
+import spotube.composeapp.generated.resources.settings_about_based_on_title
 import spotube.composeapp.generated.resources.settings_section_updates
 import spotube.composeapp.generated.resources.settings_updates_auto_check_subtitle
 import spotube.composeapp.generated.resources.settings_updates_auto_check_title
@@ -53,6 +57,25 @@ internal fun LazyListScope.updatesSection(
                         copy(autoCheckForUpdates = enabled)
                     }
                 }
+            )
+        }
+    )
+}
+
+/** Credit shown on the About tab: PVSR Music is a rebrand of the open-source Spotube app. */
+internal fun LazyListScope.aboutCreditSection() {
+    settingsSectionCard(
+        items = listOf {
+            SettingCardItem(
+                title = stringResource(Res.string.settings_about_based_on_title),
+                subtitle = stringResource(Res.string.settings_about_based_on_subtitle),
+                icon = {
+                    SettingsItemIcon(
+                        Iconsax.IconsaxInformation,
+                        stringResource(Res.string.settings_about_based_on_title)
+                    )
+                },
+                onClick = { openUrlInBrowser("https://github.com/team-spotube/spotube") }
             )
         }
     )

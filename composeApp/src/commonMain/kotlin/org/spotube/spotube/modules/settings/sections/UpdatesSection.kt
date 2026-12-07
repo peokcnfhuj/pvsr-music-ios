@@ -24,6 +24,7 @@ import org.spotube.spotube.modules.settings.components.SettingCardItem
 import org.spotube.spotube.modules.settings.components.SwitchSettingCard
 import org.spotube.spotube.openUrlInBrowser
 import org.spotube.spotube.resources.iconsax.Iconsax
+import org.spotube.spotube.resources.iconsax.IconsaxInformation
 import org.spotube.spotube.resources.iconsax.IconsaxRefreshArrow2
 import org.jetbrains.compose.resources.stringResource
 import spotube.composeapp.generated.resources.Res

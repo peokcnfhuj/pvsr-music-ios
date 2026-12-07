@@ -52,7 +52,6 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import org.spotube.spotube.core.ui.component.ApplicationMainBar
 import org.spotube.spotube.modules.welcome.pages.AppearancePage
 import org.spotube.spotube.modules.welcome.pages.BrandingPage
-import org.spotube.spotube.modules.welcome.pages.DonationPage
 import org.spotube.spotube.modules.welcome.pages.HowItWorksPage
 import org.spotube.spotube.modules.welcome.pages.PluginsPage
 import org.spotube.spotube.resources.iconsax.Iconsax
@@ -156,14 +155,9 @@ private fun WelcomeStepSwitcher(
         when (index) {
             0 -> BrandingPage(contentPadding = pagePadding)
 
-            1 -> DonationPage(
-                donations = state.donations,
-                onDonate = viewModel::openDonation,
-                contentPadding = pagePadding)
+            1 -> AppearancePage()
 
-            2 -> AppearancePage()
-
-            3 -> PluginsPage()
+            2 -> PluginsPage()
 
             else -> HowItWorksPage(contentPadding = pagePadding)
         }

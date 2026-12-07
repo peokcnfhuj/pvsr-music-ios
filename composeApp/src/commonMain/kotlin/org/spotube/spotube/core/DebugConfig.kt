@@ -32,15 +32,6 @@ object DebugConfig {
     const val FORCE_SHOW_ONBOARDING: Boolean = false
 
     /**
-     * Flip to `true` while developing to show the support reminder dialog on the next eligible
-     * app launch, ignoring both the 7-day interval and the "Support reminders" opt-out toggle.
-     * It still waits until onboarding is dismissed, and only fires once per launch.
-     *
-     * Keep it `false` when committing.
-     */
-    const val FORCE_SUPPORT_REMINDER: Boolean = false
-
-    /**
      * Flip to `true` while developing to always run the first-run guided plugin tutorial after
      * onboarding whenever no metadata plugin is selected, even if the tutorial was already
      * completed or dismissed. It still dismisses for the session when finished or skipped.
